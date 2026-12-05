@@ -1,0 +1,9 @@
+{
+  "name": "workradar-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WorkRadar MVP manager dashboard - clickable prototype",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
